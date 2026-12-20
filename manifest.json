@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "built": "2026-12-20T23:02:15",
+ "built": "2026-12-20T23:41:43",
  "sets": [
   {
    "id": "ad",
@@ -85,23 +85,23 @@
   {
    "id": "engel",
    "name": "Yüksek engeller (anten, türbin, minare…)",
-   "ver": "59d1f7c62e36",
+   "ver": "c82cdf40e198",
    "eff": "2026-12-20",
-   "bytes": 353993,
-   "sha256": "b42d690ede2bce975a2db14e0d819e1be0da5e3af0d4651d8ddf0a48b7476a81",
+   "bytes": 493687,
+   "sha256": "251bc7487d3c54583d984dc58a742ba1e6469f3b53195762f0583d4678fff6bc",
    "url": "engel.json.gz",
-   "n": 32810
+   "n": 48233
   },
   {
    "id": "hat",
    "name": "Enerji hatları ve teleferikler",
-   "ver": "c4a7360ce77d",
+   "ver": "146146d4a801",
    "eff": "2026-12-20",
-   "bytes": 84134,
-   "sha256": "e541b8f961d9244279dc85485ac7f0a48e89b53884b9e53aa56938c265647207",
+   "bytes": 104934,
+   "sha256": "2f4316f81bc03a492d554feefb8125153595e35720c5def9216b539278723331",
    "url": "hat.json.gz",
-   "n": 2421
+   "n": 3028
   }
  ],
- "version": "9df9cee46768"
+ "version": "4a95eca3f886"
 }
