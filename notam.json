@@ -1,10 +1,10 @@
 {
  "fmt": 1,
- "built": "2026-12-21T21:18Z",
+ "built": "2026-12-21T21:19Z",
  "src": "EAD Basic Area PIB (LTAA+LTBB) · © EUROCONTROL",
  "n": 78,
- "ver": "2fc40bba9bbc",
- "bytes": 12028,
- "sha256": "ff06f2ac22242432178fa3d918b92e305e4050c62b54085f7047a5f465708127",
+ "ver": "e35e35cea438",
+ "bytes": 12087,
+ "sha256": "ba46cfa2df9398750592d3a11adcab9671121bd64a8fc33a0ab369802d002ea2",
  "url": "notam.json.gz"
 }
