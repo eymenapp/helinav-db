@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "built": "2026-12-20T23:41:43",
+ "built": "2026-12-23T08:20:39",
  "sets": [
   {
    "id": "ad",
@@ -75,10 +75,10 @@
   {
    "id": "iac",
    "name": "Yaklaşma usulleri (IAC)",
-   "ver": "68bd3a4e22ca",
+   "ver": "c0eeabb7ce4c",
    "eff": "2026-11-26",
-   "bytes": 881796,
-   "sha256": "9711f8022a18fc91cf888af306c71c273dd2b0fb5f8dc2a27ef9c841a905b33d",
+   "bytes": 881273,
+   "sha256": "26aa26df0a58eea1b622c397ce3c2a38d3e6faa2c2b6729b6ddf5bb7f763025f",
    "url": "iac.json.gz",
    "n": 574
   },
@@ -103,5 +103,5 @@
    "n": 3028
   }
  ],
- "version": "4a95eca3f886"
+ "version": "eecc7121bd46"
 }
