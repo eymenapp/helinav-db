@@ -1,21 +1,21 @@
 {
  "fmt": 1,
- "built": "2026-12-27T01:19:52",
+ "built": "2026-12-28T20:07:06",
  "sets": [
   {
    "id": "ad",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Meydan ve heliportlar",
-   "ver": "4d7678e4192c",
+   "ver": "5bf72174f474",
    "eff": "2026-12-18",
-   "bytes": 24866,
-   "sha256": "cb74d82ef6bc9581c1f00ad0d1094906285bac624bba4baf5bd49d9218ae8647",
+   "bytes": 32781,
+   "sha256": "fb38d63821465539e01f5817d8908e8ce824dfed958e6617a17aa3f9ded5093a",
    "url": "ad.json.gz",
    "n": 86
   },
   {
    "id": "nav",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Seyrüsefer yardımcıları ve noktalar",
    "ver": "aff005868f20",
    "eff": "2026-12-18",
@@ -26,7 +26,7 @@
   },
   {
    "id": "rt",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "ATS yolları",
    "ver": "e5f4ce1126bf",
    "eff": "2026-12-18",
@@ -37,7 +37,7 @@
   },
   {
    "id": "ar",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Kısıtlı / tehlikeli / yasak sahalar",
    "ver": "d10bd726dbeb",
    "eff": "2026-12-18",
@@ -48,7 +48,7 @@
   },
   {
    "id": "asp",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Hava sahası (FIR, TMA, CTR)",
    "ver": "d5a8cf2b37a4",
    "eff": "2026-12-18",
@@ -59,40 +59,40 @@
   },
   {
    "id": "sid",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Kalkış usulleri (SID)",
-   "ver": "fcec4962d7d7",
+   "ver": "527210f43008",
    "eff": "2026-11-26",
    "bytes": 54990,
-   "sha256": "81765618bfb6894301148539bf904d57a942f1354977cb4f79947f3d68454ecf",
+   "sha256": "fb25f8aeb37c97488b9a942ca0f3b5d957030ecb4123cf93035c5102470260a4",
    "url": "sid.json.gz",
    "n": 1224
   },
   {
    "id": "star",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Varış usulleri (STAR)",
-   "ver": "ebb6d8525321",
+   "ver": "968ec44ce327",
    "eff": "2026-11-26",
    "bytes": 40796,
-   "sha256": "5c8e3b00249a629f28d0ffec621a0779d21d0051a83c61cc0d81b779f2e5101f",
+   "sha256": "9b98c799b94db7491dbe0d3b63989f301b97d880ada9f971c91401f1a8faae5f",
    "url": "star.json.gz",
    "n": 612
   },
   {
    "id": "iac",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Yaklaşma usulleri (IAC)",
-   "ver": "9b2eb41b5e16",
+   "ver": "ca1b3ce131ba",
    "eff": "2026-11-26",
    "bytes": 462937,
-   "sha256": "db966b0ef0a9a59aab495e3a2417421bd5046f43e4186425dd7b3c097b08a566",
+   "sha256": "c94fcc0ed72cdc281a33f08a5dcb88f062ac7a0411747992766151d81b826251",
    "url": "iac.json.gz",
    "n": 574
   },
   {
    "id": "engel",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Yüksek engeller (anten, türbin, minare…)",
    "ver": "c82cdf40e198",
    "eff": "2026-12-20",
@@ -103,7 +103,7 @@
   },
   {
    "id": "hat",
-   "built": "2026-12-27T01:19:52",
+   "built": "2026-12-28T20:07:06",
    "name": "Enerji hatları ve teleferikler",
    "ver": "146146d4a801",
    "eff": "2026-12-20",
@@ -113,5 +113,5 @@
    "n": 3028
   }
  ],
- "version": "723790bfcedd"
+ "version": "d886aca6365c"
 }
